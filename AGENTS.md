@@ -22,6 +22,10 @@ All of those must remain ignored and untracked. Never use `git add -f` or equiva
 
 Tracked docs and tests must use generic placeholders only. `docs/` is for sanitized, durable guidance; raw research material belongs in `tmp/` (ignored). `demo/` is the only place for concrete examples and must contain harmless, fictional, reproducible fixtures only. Do not hardcode a third-party directory name learned from one machine into public attribution rules; standard Windows directory names are allowed.
 
+## License
+
+This repository is released under the [MIT License](LICENSE). Only add third-party code, assets, or documentation that is MIT-compatible, and keep any required copyright/license notices. Do not remove or replace `LICENSE` or the README license section without the owner's explicit approval.
+
 ## Directory conventions
 
 - `cfg/`: machine-private runtime configuration. Tracked templates are `cfg/config.example.json` and `cfg/whitelist.example.txt`; runtime files (`cfg/config.json`, `cfg/whitelist.txt`, `cfg/python_dir.txt`) are local-only and ignored.

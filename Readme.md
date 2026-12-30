@@ -179,3 +179,9 @@ python -m pyflakes scripts tests
 - [docs/监控设计.md](docs/监控设计.md) — 为什么本版不含实时监控，以及后续可选方案。
 - [demo/README.md](demo/README.md) — 无害化演示说明。
 - [AGENTS.md](AGENTS.md) — 公开仓库约束、安全不变量、开发约定。
+
+## 许可证
+
+本项目采用 [MIT License](LICENSE) 授权，版权归 Marvin Huang（2026）所有。
+
+你可以自由使用、复制、修改、合并、发布、分发、再许可和/或销售本软件的副本，但需保留版权声明和许可声明；软件按“现状”提供，不附带任何明示或暗示的担保。
