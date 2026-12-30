@@ -8,6 +8,8 @@ Read `Readme.md`, `docs/设计说明.md`, and `docs/调研与归因经验.md` be
 
 本项目沿用全局 AGENTS 规则（`~/.dsh/AGENTS.md`）的隐私、Git 忽略与文件结尾约定；本项目是公开仓库，`Public repository contract` 完整适用，不适用私有仓库或允许上传隐私信息的例外。 This project follows the machine-global `AGENTS.md` rules for privacy, `.gitignore`, and line endings.
 
+如果机器上没有全局 `~/.dsh/AGENTS.md`：不要创建它，也不需要询问用户；只按本项目的约定执行（尤其见下方 `Public repository contract` 与 `Style and encoding`）。 If the global file does not exist on the machine, do not create it and do not ask the user about privacy: follow this project's own policy.
+
 ## Public repository contract (non-negotiable)
 
 This repository is public. **Never commit anything tied to a particular machine, user, or personal filesystem.** That includes, without limitation:
