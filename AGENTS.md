@@ -4,6 +4,10 @@ This repository is a **public** Windows 11 tool for auditing empty directories a
 
 Read `Readme.md`, `docs/设计说明.md`, and `docs/调研与归因经验.md` before architectural changes. For the optional real-time attribution design, read `docs/监控设计.md`.
 
+## Privacy and Git policy
+
+本项目沿用全局 AGENTS 规则（`~/.dsh/AGENTS.md`）的隐私、Git 忽略与文件结尾约定；本项目是公开仓库，`Public repository contract` 完整适用，不适用私有仓库或允许上传隐私信息的例外。 This project follows the machine-global `AGENTS.md` rules for privacy, `.gitignore`, and line endings.
+
 ## Public repository contract (non-negotiable)
 
 This repository is public. **Never commit anything tied to a particular machine, user, or personal filesystem.** That includes, without limitation:
