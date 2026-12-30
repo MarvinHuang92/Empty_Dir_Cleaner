@@ -1,0 +1,16 @@
+# 手动白名单示例
+#
+# 每行一条，空行和 # 开头的注释会被忽略：
+#   - 完整路径：D:\Example\Cache
+#   - 纯目录名：ExampleCache（按目录名匹配）
+#   - 通配符：D:\*Cache*、*\Backup
+# 匹配不区分大小写。白名单父目录会保护其下路径。
+#
+# 实际使用的是 cfg/whitelist.txt（本机私有，不提交 Git）。
+# 可以复制本文件为 cfg/whitelist.txt，也可以在界面里添加。
+# System Volume Information 由程序内置保护，不需要写在这里。
+#
+# 示例（取消注释后生效）：
+# D:\Example\Cache
+# ExampleCache
+# *\Cache

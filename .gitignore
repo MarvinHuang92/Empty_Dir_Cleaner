@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Public repository: never commit local machine state, personal paths,
+# real directory inventories, evidence, tokens, or runtime data.
+cfg/python_dir.txt
+cfg/config.json
+cfg/whitelist.txt
+cfg/*.local.*
+*.local.*
+AGENTS.local.md
+data/
+logs/
+tmp/
+evidence/
+
+# Local history/backup files sometimes created by tools
+*.db
+*.db-shm
+*.db-wal
+*.bak
+
+# Editor / OS noise
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

@@ -1,0 +1,15 @@
+{
+  "drives": "auto",
+  "include_removable": false,
+  "include_network": false,
+  "include_hidden": false,
+  "include_system": false,
+  "database": "data/history.db",
+  "whitelist": "cfg/whitelist.txt",
+  "log_dir": "logs",
+  "log_level": "INFO",
+  "server": {
+    "port": 0,
+    "port_range": null
+  }
+}
